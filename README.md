@@ -54,6 +54,7 @@ Tenho interesse em tecnologia, programação e desenvolvimento de software. Esto
 |---|---|---|
 | [Automação de Portão](https://github.com/BerEliandoCruz/automacao-portao-arduino) | Sistema de controle de portões utilizando motores, botões, LEDs e buzzer. | C, Arduino |
 | [Projetos SQL](https://github.com/BerEliandoCruz/projetos-sql) | Modelagem de bancos de dados, relacionamentos entre tabelas e prática de SQL. | MySQL, SQL, DBDesigner |
+| [Guia de IA 2027](https://github.com/BerEliandoCruz/guia-ia-2027) | Tutorial digital sobre IA tradicional e generativa para ingressantes de DS (P.I.T.I.C.), com exemplos filtráveis, teste rápido e carta de portfólio. | HTML, CSS, JavaScript |
 
 ## 🎯 Objetivos
 
